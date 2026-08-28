@@ -1,0 +1,11 @@
+button {
+    cursor: pointer;
+}
+
+form {
+    border: 2px solid black;
+    padding: 20px 16px;
+    background-color: rgb(173, 216, 230);
+    border-radius: 20px;
+}
+
